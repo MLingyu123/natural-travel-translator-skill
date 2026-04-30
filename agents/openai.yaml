@@ -1,0 +1,4 @@
+interface:
+  display_name: "Natural Travel Translator"
+  short_description: "Natural Chinese-English-Japanese travel translation"
+  default_prompt: "Use $natural-travel-translator to translate this travel sentence naturally."
